@@ -1,8 +1,14 @@
-
 {
-  "updated": "2026-06-27",
-  "text": "Please note: the app is licensed PER MACHINE!! If you change your hardware, the license will most likely become invalid. License duration — one year.\n\nYou can buy the program in the FunPay online store (button below) or contact me by email: novelltoall@tutamail.com",
+  "updated": "2026-12-28",
+  "text": "The license is for ONE COMPUTER and lasts one year. The program recognises the computer by its parts.\n\nYou can buy the program in the FunPay online store (the “Buy” button below) or contact me by email: novelltoall@tutamail.com. Send me the binding code shown in this window: the key is issued for it.\n\nIf you repair the computer or replace its parts, the key may stop fitting. In that case press “Request a new key” in the activation window or write to me by email. I will compare the parts and, if it was a repair, send you a new key. It is valid until the same date as the old one.",
   "links": [
-    {"label": "Buy on FunPay", "url": "https://funpay.com/en/lots/offer?id=71403267"}
+    {
+      "label": "Buy",
+      "url": "https://funpay.com/en/lots/offer?id=86865779"
+    },
+    {
+      "label": "Program website",
+      "url": "https://sparoww.ru/en/"
+    }
   ]
 }
